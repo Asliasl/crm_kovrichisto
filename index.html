@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ковровая CRM</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-light">
+    <div class="container py-4">
+        <div class="card shadow-sm">
+            <div class="card-header bg-primary text-white">
+                <h1 class="h4 mb-0">CRM для приёма заявок на ковры</h1>
+            </div>
+            <div class="card-body">
+                <form id="orderForm" class="row g-3 mb-4">
+                    <div class="col-md-4">
+                        <input type="text" class="form-control" id="clientName" placeholder="Имя клиента" required>
+                    </div>
+                    <div class="col-md-4">
+                        <input type="tel" class="form-control" id="clientPhone" placeholder="Телефон" required>
+                    </div>
+                    <div class="col-md-3">
+                        <select class="form-select" id="serviceSelect" required>
+                            <option value="">Услуга...</option>
+                            <option value="Химчистка ковра">Химчистка ковра</option>
+                            <option value="Ремонт ковра">Ремонт ковра</option>
+                            <option value="Удаление пятен">Удаление пятен</option>
+                            <option value="Обработка от моли">Обработка от моли</option>
+                        </select>
+                    </div>
+                    <div class="col-md-1">
+                        <button type="submit" class="btn btn-success w-100">+</button>
+                    </div>
+                </form>
+
+                <div class="alert alert-info d-flex justify-content-between align-items-center">
+                    <span>Активных заявок:</span>
+                    <span class="badge bg-primary rounded-pill" id="activeCount">0</span>
+                </div>
+
+                <h2 class="h5">Все заявки</h2>
+                <div id="ordersList"></div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

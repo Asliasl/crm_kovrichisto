@@ -1,0 +1,9 @@
+.order-card {
+    transition: background-color 0.2s;
+}
+.order-card:hover {
+    background-color: #f8f9fa;
+}
+.badge-status {
+    font-size: 0.9rem;
+}
